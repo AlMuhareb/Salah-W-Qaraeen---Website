@@ -729,8 +729,13 @@
       gap: 18px;
     }
 
+    .cert-card.wide {
+      grid-column: 1 / -1;
+    }
+
     .cert-header {
       display: flex;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 16px;
       margin-bottom: 18px;
@@ -1107,6 +1112,8 @@
             <div class="mini-card">University of Technology Sydney</div>
             <div class="mini-card">Google Cybersecurity Certified</div>
             <div class="mini-card">CompTIA Security+ In Progress</div>
+            <div class="mini-card">Microsoft Azure Security Engineer In Progress</div>
+            <div class="mini-card">HSC · Australian International Academy, Strathfield</div>
           </div>
         </div>
       </div>
@@ -1151,7 +1158,8 @@
               <span class="pill">Java</span>
               <span class="pill">HTML</span>
               <span class="pill">CSS</span>
-              <span class="pill">SQL Basics</span>
+              <span class="pill">SQL / SQLite</span>
+              <span class="pill">Bash</span>
             </div>
           </article>
           <article class="skill-card">
@@ -1159,10 +1167,12 @@
             <h3>Systems & Tools</h3>
             <div class="pill-row">
               <span class="pill">Linux</span>
+              <span class="pill">Kali Linux</span>
               <span class="pill">Windows</span>
               <span class="pill">Wireshark</span>
               <span class="pill">VirtualBox</span>
               <span class="pill">VMware</span>
+              <span class="pill">GitHub</span>
             </div>
           </article>
           <article class="skill-card">
@@ -1229,6 +1239,27 @@
 
         <div class="project-grid">
           <article class="project-card">
+            <div class="card-top"><div class="icon-box">⌁</div><span class="category">Cybersecurity</span></div>
+            <h3>Python Network Security Scanner</h3>
+            <p>Python scanner that automates host discovery, TCP port scanning, service enumeration, banner grabbing and HTTP security header checks, then generates text and JSON reports for vulnerability assessment. Built for authorised testing only.</p>
+            <div class="pill-row"><span class="pill">Python</span><span class="pill">Port Scanning</span><span class="pill">Vulnerability Assessment</span></div>
+            <a class="read-link" href="https://github.com/AlMuhareb/Python-Network-Security-Scanner" target="_blank" rel="noreferrer">View on GitHub</a>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><div class="icon-box">{ }</div><span class="category">Cybersecurity + Investigation</span></div>
+            <h3>SQL Injection Detection Log Analysis System</h3>
+            <p>Python and SQLite platform on Kali Linux that ingests simulated web server logs, detects SQL injection indicators, flags suspicious IPs and failed authentication attempts, and reports findings to support threat hunting and incident response.</p>
+            <div class="pill-row"><span class="pill">Python</span><span class="pill">SQLite</span><span class="pill">Log Analysis</span></div>
+            <a class="read-link" href="https://github.com/AlMuhareb/SQL-Injection-Detection-Log-Analysis-System" target="_blank" rel="noreferrer">View on GitHub</a>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><div class="icon-box">▤</div><span class="category">Web Development</span></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>This website. It started as a UTS assessment and grew into my own portfolio, built with HTML and CSS and hosted on GitHub Pages.</p>
+            <div class="pill-row"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">GitHub Pages</span></div>
+            <a class="read-link" href="https://github.com/AlMuhareb/Salah-W-Qaraeen---Website" target="_blank" rel="noreferrer">View on GitHub</a>
+          </article>
+          <article class="project-card">
             <div class="card-top"><div class="icon-box">🛡</div><span class="category">Cybersecurity</span></div>
             <h3>Microsoft Defender Hardening</h3>
             <p>Configured Defender settings and endpoint protection controls to strengthen host security and improve threat visibility.</p>
@@ -1291,7 +1322,7 @@
         <div class="section-heading">
           <div class="eyebrow">Platforms & Research</div>
           <h2>Technical labs plus criminology analysis.</h2>
-          <p>Add real profile links and badges once available. The layout supports TryHackMe, HackTheBox, GitHub and a criminology research stream.</p>
+          <p>Hands-on training on TryHackMe and HackTheBox, published code on GitHub, and a criminology research stream.</p>
         </div>
 
         <div class="platform-grid">
@@ -1316,8 +1347,9 @@
           <article class="platform-card">
             <div class="card-top"><div class="icon-box">GH</div><span class="status">Repository showcase</span></div>
             <h3>GitHub</h3>
-            <p>A future home for Python security scripts, lab documentation, networking utilities and technical writeups.</p>
-            <div class="metric-list"><div class="metric-item">› Python Scripts</div><div class="metric-item">› Lab Notes</div><div class="metric-item">› Network Tools</div><div class="metric-item">› Security Docs</div></div>
+            <p>Home for my Python security tools, lab documentation and technical writeups.</p>
+            <div class="metric-list"><div class="metric-item">› Network Security Scanner</div><div class="metric-item">› SQL Injection Log Analyser</div><div class="metric-item">› Portfolio Website</div><div class="metric-item">› Security Docs</div></div>
+            <a class="read-link" href="https://github.com/AlMuhareb" target="_blank" rel="noreferrer">View GitHub profile</a>
           </article>
         </div>
       </div>
@@ -1333,7 +1365,7 @@
 
         <div class="cert-grid">
           <article class="cert-card">
-            <div class="cert-header"><div class="icon-box">★</div><span class="status">Completed</span></div>
+            <div class="cert-header"><div class="icon-box">★</div><span class="status">Completed · Jun 2025</span></div>
             <h3>Google Cybersecurity Professional Certificate</h3>
             <div class="pill-row"><span class="pill">Linux</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">SIEM</span><span class="pill">Incident Response</span><span class="pill">Security Operations</span></div>
           </article>
@@ -1343,11 +1375,16 @@
             <div class="pill-row"><span class="pill">Threat Management</span><span class="pill">Cryptography</span><span class="pill">Access Control</span><span class="pill">Governance</span><span class="pill">Enterprise Security</span></div>
           </article>
           <article class="cert-card">
+            <div class="cert-header"><div class="icon-box">★</div><span class="status">In Progress</span></div>
+            <h3>Microsoft Azure Security Engineer Associate</h3>
+            <div class="pill-row"><span class="pill">Azure</span><span class="pill">Cloud Security</span><span class="pill">Identity & Access</span><span class="pill">Security Operations</span></div>
+          </article>
+          <article class="cert-card">
             <div class="cert-header"><div class="icon-box">★</div><span class="status">Completed</span></div>
             <h3>CPP20218 Certificate II in Security Operations</h3>
             <div class="pill-row"><span class="pill">Security Operations</span><span class="pill">Access Control</span><span class="pill">Observation</span><span class="pill">Incident Reporting</span></div>
           </article>
-          <article class="cert-card">
+          <article class="cert-card wide">
             <div class="cert-header"><div class="icon-box">★</div><span class="status">Completed</span></div>
             <h3>Additional Licences & Training</h3>
             <div class="pill-row"><span class="pill">CPR & First Aid</span><span class="pill">White Card</span><span class="pill">Blue Card</span><span class="pill">Yellow Card</span></div>
@@ -1405,7 +1442,7 @@
         <h3>Security Operations Officer</h3>
         <div class="company">Sentinel Security Group</div>
       </div>
-      <span class="period">2025 - Present</span>
+      <span class="period">Aug 2025 - Present</span>
     </div>
     <p>
       Operate and monitor CCTV surveillance systems, alarm management platforms, motion detection technologies, and access control systems to identify and respond to security incidents. Analyse security alerts and suspicious activity, conduct preliminary investigations, produce incident reports and event logs, and apply risk assessment methodologies to support security operations and compliance requirements.
